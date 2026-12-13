@@ -1,0 +1,15 @@
+{
+  "name": "brightcart-growth-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BrightCart Growth's PlayPulse agent: Benchmarks Flipkart against its top similar apps (Meesho, PhonePe, JioHotstar): streams each app's newest reviews via the export endpoint (5 credits flat per app) and computes score distributions and low-star complaint themes locally.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node agent.mjs",
+    "dry-run": "node agent.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

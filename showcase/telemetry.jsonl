@@ -1,0 +1,11 @@
+{"ts": "2026-12-13T22:56:12.203Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/me/credits?", "status": 200, "latencyMs": 413, "credits": 0, "attempt": 1}
+{"ts": "2026-12-13T22:56:13.104Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.flipkart.android/similar?country,lang", "status": 200, "latencyMs": 894, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:13.673Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.flipkart.android?country,lang", "status": 200, "latencyMs": 513, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:27.613Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.flipkart.android/reviews/export", "status": 200, "latencyMs": 13938, "credits": 5, "attempt": 1, "rows": 10000}
+{"ts": "2026-12-13T22:56:28.068Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.meesho.supply?country,lang", "status": 200, "latencyMs": 422, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:38.482Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.meesho.supply/reviews/export", "status": 200, "latencyMs": 10413, "credits": 5, "attempt": 1, "rows": 10000}
+{"ts": "2026-12-13T22:56:38.887Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.phonepe.app?country,lang", "status": 200, "latencyMs": 365, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:47.888Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/com.phonepe.app/reviews/export", "status": 200, "latencyMs": 8999, "credits": 5, "attempt": 1, "rows": 10000}
+{"ts": "2026-12-13T22:56:48.314Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/in.startv.hotstar?country,lang", "status": 200, "latencyMs": 414, "credits": 1, "attempt": 1}
+{"ts": "2026-12-13T22:56:58.127Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/apps/in.startv.hotstar/reviews/export", "status": 200, "latencyMs": 9812, "credits": 5, "attempt": 1, "rows": 10000}
+{"ts": "2026-12-13T22:56:58.559Z", "agent": "competitor-benchmark", "method": "GET", "path": "/v2/me/credits?", "status": 200, "latencyMs": 362, "credits": 0, "attempt": 1}
